@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Heroes.Console/Heroes.Console.csproj" />
+  <Project Path="Heroes.Engine/Heroes.Engine.csproj" />
+</Solution>
